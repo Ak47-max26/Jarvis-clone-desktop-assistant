@@ -85,11 +85,10 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 ## 📌Author
 
-👤 **Kishan Kumar Rai**
+👤 **Kasam Akshay**
 
-- Twitter: [@kishan_rajput23](https://twitter.com/kishan_rajput23)
-- Github: [@kishanrajput23](https://github.com/kishanrajput23)
-- LinkedIn: [@kishan-kumar-rai](https://linkedin.com/in/kishan-kumar-rai-23112000)
+- Github: [@Ak47-max26](https://github.com/Ak47-max26)
+- LinkedIn: [@Akshay Kasam](https://www.linkedin.com/in/akshay-kasam-a4ab61293/)
 
 ## 📌Show your support
 
